@@ -1,3 +1,4 @@
 AMAN new push test
 yeah its working
 branch2
+git log --all --graph
